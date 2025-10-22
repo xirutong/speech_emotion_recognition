@@ -1,0 +1,45 @@
+{
+  "overall_metrics": {
+    "overall_accuracy": 0.7314102564102565,
+    "emotion_class_accuracy": 0.5461538461538461,
+    "total_samples": 780
+  },
+  "valence_metrics": {
+    "accuracy": 0.6833333333333333,
+    "precision": 0.656140350877193,
+    "recall": 0.5565476190476191,
+    "f1_score": 0.6022544283413849
+  },
+  "activation_metrics": {
+    "accuracy": 0.7794871794871795,
+    "precision": 0.8835341365461847,
+    "recall": 0.7942238267148014,
+    "f1_score": 0.8365019011406845
+  },
+  "per_class_metrics": {
+    "Sadness (0,0)": {
+      "precision": 0.3701923076923077,
+      "recall": 0.6209677419354839,
+      "f1_score": 0.463855421686747,
+      "support": 124
+    },
+    "Anger (0,1)": {
+      "precision": 0.7003484320557491,
+      "recall": 0.628125,
+      "f1_score": 0.6622734761120264,
+      "support": 320
+    },
+    "Pleasure (1,0)": {
+      "precision": 0.33783783783783783,
+      "recall": 0.24509803921568626,
+      "f1_score": 0.2840909090909091,
+      "support": 102
+    },
+    "Joy (1,1)": {
+      "precision": 0.5829383886255924,
+      "recall": 0.5256410256410257,
+      "f1_score": 0.5528089887640449,
+      "support": 234
+    }
+  }
+}

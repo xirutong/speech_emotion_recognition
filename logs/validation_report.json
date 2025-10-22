@@ -1,0 +1,7 @@
+{
+  "overall_metrics": {
+    "valence_accuracy": 0.6846153846153846,
+    "activation_accuracy": 0.7871794871794872,
+    "overall_accuracy": 0.735897435897436
+  }
+}
