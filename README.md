@@ -110,7 +110,7 @@ pip install -r requirements.txt
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/xirutong/ser_cnn_classifier
+git clone https://github.com/xirutong/speech_emotion_recognition
 cd speech_emotion_recognition
 ```
 
